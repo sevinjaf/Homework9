@@ -1,0 +1,14 @@
+/Users/sevinc/Desktop/Homework9/Homework9/bin/Debug/net10.0/Homework9
+/Users/sevinc/Desktop/Homework9/Homework9/bin/Debug/net10.0/Homework9.deps.json
+/Users/sevinc/Desktop/Homework9/Homework9/bin/Debug/net10.0/Homework9.runtimeconfig.json
+/Users/sevinc/Desktop/Homework9/Homework9/bin/Debug/net10.0/Homework9.dll
+/Users/sevinc/Desktop/Homework9/Homework9/bin/Debug/net10.0/Homework9.pdb
+/Users/sevinc/Desktop/Homework9/Homework9/obj/Debug/net10.0/Homework9.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sevinc/Desktop/Homework9/Homework9/obj/Debug/net10.0/Homework9.AssemblyInfoInputs.cache
+/Users/sevinc/Desktop/Homework9/Homework9/obj/Debug/net10.0/Homework9.AssemblyInfo.cs
+/Users/sevinc/Desktop/Homework9/Homework9/obj/Debug/net10.0/Homework9.csproj.CoreCompileInputs.cache
+/Users/sevinc/Desktop/Homework9/Homework9/obj/Debug/net10.0/Homework9.dll
+/Users/sevinc/Desktop/Homework9/Homework9/obj/Debug/net10.0/refint/Homework9.dll
+/Users/sevinc/Desktop/Homework9/Homework9/obj/Debug/net10.0/Homework9.pdb
+/Users/sevinc/Desktop/Homework9/Homework9/obj/Debug/net10.0/Homework9.genruntimeconfig.cache
+/Users/sevinc/Desktop/Homework9/Homework9/obj/Debug/net10.0/ref/Homework9.dll
